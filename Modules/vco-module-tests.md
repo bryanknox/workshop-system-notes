@@ -34,14 +34,30 @@ The Build Guide says "Build your boards in this order:" and lists four boards:
 The "Building the VCO" section gives assembly steps only.
 It has no step to connect power and no test step.
 
-### When the guide does the test
+### Tests in the guide
 
 https://www.musicthing.co.uk/Workshop_System_Build_Guide/#putting-it-all-together
 
-The test is in the "Putting it all together" section, after the four boards are complete.
-The guide says "loosely assemble and test the board before putting on all the nuts and knobs".
-The guide then says "Connect power and test the board."
-The guide refers to the Quick Start for the test details.
+https://www.musicthing.co.uk/Workshop_Quick_Start/#your-first-patch
+
+#### Power supply check
+
+1. Plug in USB C power
+2. Turn on power switch
+3. LEDs on the power supply board will light up.
+4. Voltages submodule's four big buttons light up.
+   - Tap one button, it will latch on.
+    - No lights? You don’t have any power.
+
+#### Slopes power check
+
+Repeat the following for both the top and bottom parts of the Slopes submodule:
+
+1. Flip right switch to **Loop**
+2. Set knob to 12 o’clock
+3. Expected: The LEDs loop up and down.
+
+If neither set of LEDs loops, the power supply is giving 5V or 9V but not 15V.
 
 ### Power
 
