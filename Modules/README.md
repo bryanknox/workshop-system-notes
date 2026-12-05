@@ -13,5 +13,6 @@ This list gives each module and its submodules from left to right:
    1. Amplifier
    2. 4 Voltages
 4. Humpback Filters
-5. Slopes
 6. Mix
+   1. Slopes
+   1. Mix

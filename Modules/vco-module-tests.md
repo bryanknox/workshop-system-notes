@@ -51,6 +51,8 @@ https://www.musicthing.co.uk/Workshop_Quick_Start/#your-first-patch
 
 #### Slopes power check
 
+https://www.musicthing.co.uk/Workshop_Quick_Start/#your-first-patch
+
 Repeat the following for both the top and bottom parts of the Slopes submodule:
 
 1. Flip right switch to **Loop**
@@ -58,6 +60,30 @@ Repeat the following for both the top and bottom parts of the Slopes submodule:
 3. Expected: The LEDs loop up and down.
 
 If neither set of LEDs loops, the power supply is giving 5V or 9V but not 15V.
+Check with a different USB C power supply.
+
+Note: Slope LEDs may flicker when touched.
+
+#### Test VCO with Mixer
+
+https://www.musicthing.co.uk/Workshop_Quick_Start/#your-first-patch
+
+1. Plug headphones into either of the Mix's headphone outs.
+   - Turn the headphone volume knob down.
+2. Plug a patch cable
+   - From SineSquare Oscillators' top sine wave output (↓).
+   - To Mix input 1 (↑).
+3. On SineSquare Oscillators:
+   - Turn the top FM knob right down.
+   - Put the top oscillator knob to 12 o’clock.
+   - Turn the little Mix 1 knob to 12 o’clock
+4. On Mix:
+   - Turn the top Pan knob to 12 o’clock.
+   - Gradually turn up the headphone volume knob.
+
+You should hear a sound.
+
+Wiggle the top knob on the oscillator and the sound should wiggle.
 
 ### Power
 
