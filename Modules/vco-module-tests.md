@@ -75,10 +75,10 @@ https://www.musicthing.co.uk/Workshop_Quick_Start/#your-first-patch
    - To Mix input 1 (↑).
 3. On SineSquare Oscillators:
    - Turn the top FM knob right down.
-   - Put the top oscillator knob to 12 o’clock.
-   - Turn the little Mix 1 knob to 12 o’clock
+   - Put the top frequency knob to 12 o’clock.
 4. On Mix:
-   - Turn the top Pan knob to 12 o’clock.
+   - Turn the channel 1 knob to 12 o’clock
+   - Turn the channel 1 (top) Pan knob to 12 o’clock.
    - Gradually turn up the headphone volume knob.
 
 You should hear a sound.

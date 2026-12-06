@@ -1,6 +1,6 @@
 # VCO module
 
-The front panel of the VCO module has labels for four submodules:
+The front panel of the VCO module has four labeled submodules:
 
 1. SineSquare Oscillators: [vco-sine-square-submodule.md](vco-sine-square-submodule.md)
 2. Stereo In: [vco-stereo-in-submodule.md](vco-stereo-in-submodule.md)
