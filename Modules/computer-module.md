@@ -35,6 +35,8 @@ Other:
 - Program card socket
 - LEDs (see [LEDs](#leds))
 
+Build and test notes for the module: [computer-module-tests.md](computer-module-tests.md)
+
 ## Program cards and the program card socket
 
 Program cards are the tiny memory cards that hold the Computer's programs. A program is a `.uf2` firmware file.
