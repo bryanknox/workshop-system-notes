@@ -30,17 +30,10 @@ Patch sockets:
 - Pulse 1 output
 - Pulse 2 output
 
-LEDs:
-- 1-L
-- 1-R
-- 2-L
-- 2-R
-- 3-L
-- 3-R
-
 Other:
 - USB C socket
 - Program card socket
+- LEDs (see [LEDs](#leds))
 
 ## Program cards and the program card socket
 
@@ -174,6 +167,45 @@ Possible reasons to choose Method 1 (unconfirmed):
 Possible reason to choose Method 2 (unconfirmed):
 
 - You do not remove the main knob. The [install page](https://www.musicthing.co.uk/workshopsystem/program-cards/install/) says the knob is stiff: "it's stiff at first, gets easier quickly".
+
+## LEDs
+
+The Computer has six LEDs in two columns of three. The LEDs have no fixed function. Each program sets the function of each LED.
+
+The ComputerCard library gives each LED an index number from 0 to 5:
+
+```
+0 1
+2 3
+4 5
+```
+
+A program can set the brightness of an LED from 0 (off) to 4095 (full brightness). The library uses PWM to control the brightness. A program can also turn an LED fully on or off.
+
+Some example programs in the library use the LEDs like this:
+
+- `card_info`: The top four LEDs show eight bits of the card ID, as four 2-bit brightness levels. The bottom two LEDs show if the card stores more than 2 MB.
+- `calibrated_input`: The LED with index 5 comes on if the inputs are not calibrated.
+- `normalisation_probe`: An LED comes on when a cable is in the related socket.
+
+Source: https://github.com/TomWhitwell/Workshop_Computer/tree/main/Demonstrations%2BHelloWorlds/PicoSDK/ComputerCard
+
+### Example: Reverb+
+
+Reverb+ (card 20) is one example of how a program can use the LEDs. Reverb+ gives each LED a fixed function. The Reverb+ page numbers the LEDs from 1 to 6.
+
+| LED | Position | Function |
+|---|---|---|
+| 1 | Top left | Wet level high: the upper segment of the VU meter for the wet output |
+| 2 | Top right | Input clip: shows clipping on the reverb input |
+| 3 | Middle left | Wet level mid: the middle segment of the VU meter for the wet output |
+| 4 | Middle right (unconfirmed) | Pulse Out 1 state: copies the activity of Pulse Out 1 |
+| 5 | Bottom left | Wet level low: the lower segment of the VU meter for the wet output |
+| 6 | Bottom right (unconfirmed) | Pulse Out 2 state: copies the activity of Pulse Out 2 |
+
+The left column is a VU meter for the wet output. When the top left LED stays on, the reverb output is clipping.
+
+Source: http://computer.musicthing.co.uk/programs/20-reverb/
 
 ## Processor
 
