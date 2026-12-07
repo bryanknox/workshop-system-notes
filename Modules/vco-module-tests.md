@@ -45,7 +45,7 @@ https://www.musicthing.co.uk/Workshop_Quick_Start/#your-first-patch
 1. Plug in USB C power
 2. Turn on power switch
 3. LEDs on the power supply board will light up.
-4. Voltages submodule's four big buttons light up.
+4. On the VCF module, the four big buttons of the 4 Voltages submodule light up.
    - Tap one button, it will latch on.
     - No lights? You don’t have any power.
 
@@ -53,7 +53,7 @@ https://www.musicthing.co.uk/Workshop_Quick_Start/#your-first-patch
 
 https://www.musicthing.co.uk/Workshop_Quick_Start/#your-first-patch
 
-Repeat the following for both the top and bottom parts of the Slopes submodule:
+Repeat the following for both the top and bottom parts of the Slopes submodule on the Mix module:
 
 1. Flip right switch to **Loop**
 2. Set knob to 12 o’clock
