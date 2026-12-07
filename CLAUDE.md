@@ -16,7 +16,11 @@ Prefer these sources, roughly in this order (URLs are in [README.md](README.md))
 4. The Workshop Notes newsletter (Substack), the Music Thing Discord, and videos (Mylar Melodies, DivKit).
 5. The browser-based virtual Workshop System at `vincentmaurer.de/patch-notes/` for trying out patches.
 
-Every note should cite the source URL a fact came from. If a fact comes from somewhere other than the official Music Thing pages, say so in the note. Don't present guesses about circuit behavior as fact.
+These are personal notes that may help others. Being helpful, easy to read, and quick to reference come first. So:
+
+- Put source URLs in a `Source:` or `Sources:` line at the end of a section. Don't attribute facts inline (for example, "Music Thing says…").
+- Mark a fact or guess that has no authoritative source with `(unconfirmed)`. Don't say which sources were checked or what they lack.
+- Don't present guesses about circuit behavior as fact.
 
 ## Note structure
 
