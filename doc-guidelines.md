@@ -14,23 +14,8 @@ These are guideline for writing user-facing markdown files in this repo.
 
 ## Writing rules (STE)
 
-Use Simplified Technical English (STE). The rules come from the `technical-english` skill in `.claude/skills/technical-english/`. The source of the skill is the
-[simplified-technical-english](https://github.com/jsath/simplified-technical-english) repo.
-
-| Rule | Example |
-|---|---|
-| Use one meaning for each word. | "Check" is a verb only. |
-| Write instructions with 20 words or fewer. | Count the words. |
-| Write descriptions with 25 words or fewer. | Count the words. |
-| Write 6 sentences or fewer in a paragraph. | One topic in each paragraph. |
-| Write one instruction in each sentence. | Use a numbered list for a sequence. |
-| Use the active voice. Use the imperative for instructions. | "Send the token." Not "The token should be sent." |
-| Use the present tense. | "The gateway rejects the request." |
-| Keep the articles (a, an, the). | "Open the file." Not "Open file." |
-| Do not use more than 3 nouns in a row. | Break up noun clusters. |
-| Put warnings first. | "Do not commit this file. It is local only." |
-| Use simple words. | "use", not "utilize". "start", not "initiate". "make sure", not "ensure". |
-| Do not use filler words or em dashes. | No "robust", "seamless", "comprehensive". |
+Use Simplified Technical English (STE) by using the `technical-english` skill in `.claude/skills/technical-english/`. The source of the skill is the
+[jsath/simplified-technical-english](https://github.com/jsath/simplified-technical-english) GitHub repo.
 
 Do not change code, URLs, header names, paths, commands, or error messages. Keep them exact.
 
