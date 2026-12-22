@@ -10,6 +10,14 @@ Sources:
 
 This note answers one question: can a builder test the VCO module before the other modules are complete?
 
+## Contents
+
+- [Summary](#summary)
+- [What the official pages state](#what-the-official-pages-state)
+- [Inferences (not stated on the official pages)](#inferences-not-stated-on-the-official-pages)
+- [Multimeter test without the Mix module (not official)](#multimeter-test-without-the-mix-module-not-official)
+- [Missing data](#missing-data)
+
 ## Summary
 
 The official pages give no test for the VCO module alone.

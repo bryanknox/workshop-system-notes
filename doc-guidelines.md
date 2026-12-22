@@ -1,96 +1,84 @@
-# doc-guidelines.md
+# Documentation guidelines
 
-These are guideline for writing user-facing markdown files in this repo.
+These guidelines are for the Markdown notes in this repo.
+
+## Contents
+
+- [Structure rules](#structure-rules)
+- [Writing rules (STE)](#writing-rules-ste)
+- [Facts and sources](#facts-and-sources)
+- [Link rules](#link-rules)
+- [Maintenance rules](#maintenance-rules)
 
 ## Structure rules
 
-1. Use progressive disclosure. Give a short description of a topic first. Then link to the details.
-2. Keep each file on one topic. Link between files.
-3. Link to the source files. Do not copy their content.
-4. Use markdown headings for each section, so that other files can link to them.
-5. Add a "Contents" section before the first heading section in a complex file. A complex file has 4 or more sections. Each item is a link to one heading. The link text is the heading text.
-6. Keep the documentation concise. Use tables and lists, not long paragraphs.
-7. Give each doc folder a `README.md`. The README gives the reading order, links to the other files in the folder, links to the `README.md` files of each immediate subfolder, and links to these guidelines.
+1. Give a short description of the topic first. Then give the details, or link to them.
+2. Keep each note on one topic. Link between notes.
+3. Use a Markdown heading for each section, so that other notes can link to it.
+4. Add a "Contents" section to each note that has 4 or more `##` sections.
+   - Put it after the introduction, before the first `##` section.
+   - Add one link for each `##` section. Use the heading text as the link text.
+5. Keep notes concise. Use tables and lists, not long paragraphs.
+6. Give each notes folder a `README.md` that has:
+   - Links to the notes in the folder, in reading order
+   - A link to the `README.md` of each immediate subfolder
+   - A link to these guidelines
 
 ## Writing rules (STE)
 
-Use Simplified Technical English (STE) by using the `technical-english` skill in `.claude/skills/technical-english/`. The source of the skill is the
-[jsath/simplified-technical-english](https://github.com/jsath/simplified-technical-english) GitHub repo.
+Use Simplified Technical English (STE). The [technical-english skill](.claude/skills/technical-english/SKILL.md) has the rules.
+The skill comes from the [jsath/simplified-technical-english](https://github.com/jsath/simplified-technical-english) repo.
 
-Do not change code, URLs, header names, paths, commands, or error messages. Keep them exact.
+Do not change quotes, panel labels, specs, code, URLs, paths, commands, or error messages. Keep them exact.
+
+## Facts and sources
+
+1. Write facts in your own words. Do not copy long text from a source.
+2. Put the source URLs in a `Source:` or `Sources:` line at the end of the section.
+3. Write `(unconfirmed)` after a fact or a guess that has no authoritative source.
+4. Write `[value missing]` when a fact is missing. Do not guess.
 
 ## Link rules
 
 ### Links to files in this repo
 
-- Use relative links. The repo root is `../` from `APIs/`. Add one `../` for each subfolder level.
-  For example, the repo root is `../../` from `APIs/v2-api/`.
-- Link to a heading with an anchor: `../../doc-guidelines.md#link-rules`.
-- Link to these guidelines from a doc folder with a relative link, for example `../../doc-guidelines.md`.
-- Use the file name or document title as the link text.
-- Link to a folder when the folder is the topic (for example, `../v1-api/`).
+- Use relative links. From a note in `Modules/`, the repo root is `../`.
+- Link to a heading with an anchor, for example `../doc-guidelines.md#link-rules`.
+- Use link text that names the target, for example the note title or the file name.
+- Link to a folder when the folder is the topic, for example `../Eurorack/`.
 
 ### Links to web pages
 
-- Do not put a token, a key, or other secret in a URL.
+- Link to the section of the page if it has an anchor, for example `#ring-mod`.
+- Do not put a token, a key, or another secret in a URL.
 
-### Links to files in other repos
+### Links to files in GitHub repos
 
-Use a URL that is pinned to one commit SHA. Do not use a branch name. A pinned link always shows the code that the doc describes.
+Use a URL with the full 40-character commit SHA. Do not use a branch name.
+A link with a SHA always shows the version that the note describes.
 
-| Host | File or folder URL |
+| Target | URL |
 |---|---|
-| GitHub file | `https://github.com/<org>/<repo>/blob/<sha>/<path>` |
-| GitHub folder | `https://github.com/<org>/<repo>/tree/<sha>/<path>` |
-| Azure DevOps file or folder | `https://dev.azure.com/<org>/<project>/_git/<repo>?path=/<path>&version=GC<sha>` |
-
-Use the full 40-character SHA.
-
+| File | `https://github.com/<org>/<repo>/blob/<sha>/<path>` |
+| Folder | `https://github.com/<org>/<repo>/tree/<sha>/<path>` |
 
 ## Maintenance rules
 
-1. Do an STE audit of each changed file. Use the `technical-english` skill in audit mode.
-2. Check all links after a change. Use the link-check script in [Check the links](#check-the-links).
+1. Audit each changed note with the `technical-english` skill in audit mode.
+2. Update the folder `README.md` when you add, rename, or remove a note.
+3. Update the "Contents" section when you change a `##` heading.
+4. Check the links after each change.
 
 ### Check the links
 
-Run this from the repo root in Git Bash. Set `DOC_DIR` to the folder that you changed.
-The script shows each relative link that has no target file.
+Run this script from the repo root in Git Bash. It shows each relative link that has no target file.
 
 ```bash
-DOC_DIR=APIs/v2-api
-cd "$DOC_DIR"
-grep -Ho '](\([^)#]*\)' *.md | sed 's/](//' | grep -v ':http' | sort -u |
-  while IFS=: read -r f l; do [ -z "$l" ] || [ -e "$l" ] || echo "$f -> $l"; done
+git ls-files -co --exclude-standard '*.md' | while read -r f; do
+  grep -oE '\]\([^)#]+' "$f" | cut -c3- | grep -v '^http' | sort -u |
+    while read -r l; do [ -e "$(dirname "$f")/$l" ] || echo "$f -> $l"; done
+done
 ```
 
-If you run the script in the repo root, it shows one line for its own pattern in `doc-guidelines.md`. Ignore that line.
-
-The script does not check web URLs or heading anchors. Open a sample of the URLs. Compare anchors with the target headings manually.
-
-
-
-## Read It and Write It lines
-
-Two lines near the top of a doc tell the reader when the doc is useful.
-
-| Line | Content |
-|---|---|
-| `**Read It:**` | One sentence that tells when to read the doc. |
-| `**Write It:**` | One sentence that tells when to change the doc. |
-
-1. Put the two lines after the title, before the first paragraph or section.
-2. Make each line its own paragraph, with an empty line before it and after it. Markdown then does not join it to the other line or to the text near it.
-3. Put the `Read It` line first.
-
-Example:
-
-```markdown
-# Local stack
-
-**Read It:** Read this before you start, stop, or examine the local stack.
-
-**Write It:** Change this when a change to the AppHost or to the stack scripts changes a step.
-
-The local stack runs the database, the BFF, and the web app on your computer.
-```
+The script does not check web URLs or heading anchors.
+Open the web URLs that you changed. Compare each changed anchor with its target heading.

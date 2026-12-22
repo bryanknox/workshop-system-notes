@@ -37,6 +37,14 @@ Other:
 
 Build and test notes for the module: [computer-module-tests.md](computer-module-tests.md)
 
+## Contents
+
+- [Program cards and the program card socket](#program-cards-and-the-program-card-socket)
+- [USB C socket](#usb-c-socket)
+- [Write a program to a program card](#write-a-program-to-a-program-card)
+- [LEDs](#leds)
+- [Processor](#processor)
+
 ## Program cards and the program card socket
 
 Program cards are the tiny memory cards that hold the Computer's programs. A program is a `.uf2` firmware file.
@@ -190,7 +198,7 @@ Some example programs in the library use the LEDs like this:
 - `calibrated_input`: The LED with index 5 comes on if the inputs are not calibrated.
 - `normalisation_probe`: An LED comes on when a cable is in the related socket.
 
-Source: https://github.com/TomWhitwell/Workshop_Computer/tree/main/Demonstrations%2BHelloWorlds/PicoSDK/ComputerCard
+Source: https://github.com/TomWhitwell/Workshop_Computer/tree/a4e52be01b57a4e3fc36015c7c3637f43aabdd87/Demonstrations%2BHelloWorlds/PicoSDK/ComputerCard
 
 ### Example: Reverb+
 

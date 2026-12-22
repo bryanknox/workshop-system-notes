@@ -4,6 +4,16 @@ Physical Module: Computer
 
 This note answers one question: how can a builder test the Computer module without the other modules?
 
+## Contents
+
+- [Summary](#summary)
+- [Warnings](#warnings)
+- [Basic test: LEDs](#basic-test-leds)
+- [Test the controls with the Turing Machine card](#test-the-controls-with-the-turing-machine-card)
+- [Test the sockets with patch cables (unconfirmed)](#test-the-sockets-with-patch-cables-unconfirmed)
+- [Limits](#limits)
+- [Missing data](#missing-data)
+
 ## Summary
 
 The official pages give no full test for the Computer.

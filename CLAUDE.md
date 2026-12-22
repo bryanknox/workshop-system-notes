@@ -24,6 +24,8 @@ These are personal notes that may help others. Being helpful, easy to read, and 
 
 ## Note structure
 
+Before you write or change a note, read [doc-guidelines.md](doc-guidelines.md).
+
 The notes follow the physical hardware: a **module** is one of the DIY kit's four PCBs, and a **submodule** is a labeled section on the front panel. [Modules/README.md](Modules/README.md) is the index of modules and their submodules, listed left to right as they sit in the case: Computer, VCO, VCF, Mix. The VCF module holds the Amplifier, 4 Voltages, and Humpback Filters submodules. The Mix module holds the Slopes and Mix submodules.
 
 So far only the VCO and Computer modules have notes. To add notes for another module, copy the VCO pattern:

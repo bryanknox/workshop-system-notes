@@ -6,6 +6,8 @@ Notes about the Music Thing Modular Workshop System.
 > Tom Whitwell designed it.
 > It is one of the open source hardware products from [Music Thing Modular](https://www.musicthing.co.uk/).
 
+To write or change a note, see the [Documentation guidelines](doc-guidelines.md).
+
 ## Links
 
 Music Thing Modular site: https://www.musicthing.co.uk/
@@ -35,8 +37,12 @@ DivKit video: https://www.youtube.com/watch?v=D0H_VsJ15go
 - The video is a detailed look at the Computer module.
 - The Computer module is separate from the Workshop System.
 
+## Modules
+
+The [Modules](Modules/README.md) index lists each module, its submodules, and the notes for them.
+
 ## Eurorack
 
-Notes about the Eurorack format are in the [Eurorack](Eurorack/) folder.
+Notes about the Eurorack format are in the [Eurorack](Eurorack/README.md) folder.
 
 - [Eurorack power](Eurorack/eurorack-power.md): power cables, and the cables that fit the Workshop System.
