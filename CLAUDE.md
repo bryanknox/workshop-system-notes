@@ -28,15 +28,13 @@ Before you write or change a note, read [doc-guidelines.md](doc-guidelines.md).
 
 The notes follow the physical hardware: a **module** is one of the DIY kit's four PCBs, and a **submodule** is a labeled section on the front panel. [Modules/README.md](Modules/README.md) is the index of modules and their submodules, listed left to right as they sit in the case: Computer, VCO, VCF, Mix. The VCF module holds the Amplifier, 4 Voltages, and Humpback Filters submodules. The Mix module holds the Slopes and Mix submodules.
 
-So far only the VCO and Computer modules have notes. To add notes for another module, copy the VCO pattern:
+So far only the VCO and Computer modules have notes. The existing notes predate the submodule layout and are being migrated to it. Files:
 
 - `Modules/<module>-module.md`: names the submodules as labeled on the front panel and lists each submodule's note file.
-- `Modules/<module>-<submodule>-submodule.md`, for example `vco-ring-mod-submodule.md`. Each one starts with:
-  - an `# <Name> submodule` heading
-  - a `Physical Module: <Module>` line
-  - the Quick Start anchor URL for that submodule
-  - then a prose description: what it does, alternate uses (for example, Ring Mod working as a VCA), and specs (for example, Stompbox pedal power)
+- `Modules/<module>-<submodule>-submodule.md`, for example `vco-ring-mod-submodule.md`. Follow the layout and template in [doc-guidelines.md#submodule-notes](doc-guidelines.md#submodule-notes).
 - When you add a module or submodule note, update [Modules/README.md](Modules/README.md) and the parent `<module>-module.md`.
+
+Long or complex content (procedures, circuit theory, full patches) goes in `Articles/` or `Patches/`, and the submodule note links to it. Create a folder and its `README.md` when it gets its first note.
 
 General notes about the Eurorack format (power, sizes, and so on) go in `Eurorack/`, not in `Modules/`. [README.md](README.md) links to each one.
 
