@@ -24,6 +24,13 @@ These guidelines are for the Markdown notes in this repo.
    - Links to the notes in the folder, in reading order
    - A link to the `README.md` of each immediate subfolder
    - A link to these guidelines
+7. Write only about the subject of the note. Do not write about the note itself. For example, do not write about:
+   - The layout or the structure of the note
+   - These guidelines, or a variance from them
+   - How you found, selected, or wrote the content
+   - Which sources you examined, or what a source does not have
+
+   The link to these guidelines in a folder `README.md` is the only exception.
 
 ## Submodule notes
 

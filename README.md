@@ -41,6 +41,10 @@ DivKit video: https://www.youtube.com/watch?v=D0H_VsJ15go
 
 The [Modules](Modules/README.md) index lists each module, its submodules, and the notes for them.
 
+## Articles
+
+The [Articles](Articles/README.md) folder has procedures and detailed topics, for example how to write a program to a Computer program card.
+
 ## Eurorack
 
 Notes about the Eurorack format are in the [Eurorack](Eurorack/README.md) folder.

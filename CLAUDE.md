@@ -28,7 +28,7 @@ Before you write or change a note, read [doc-guidelines.md](doc-guidelines.md).
 
 The notes follow the physical hardware: a **module** is one of the DIY kit's four PCBs, and a **submodule** is a labeled section on the front panel. [Modules/README.md](Modules/README.md) is the index of modules and their submodules, listed left to right as they sit in the case: Computer, VCO, VCF, Mix. The VCF module holds the Amplifier, 4 Voltages, and Humpback Filters submodules. The Mix module holds the Slopes and Mix submodules.
 
-So far only the VCO and Computer modules have notes. The existing notes predate the submodule layout and are being migrated to it. Files:
+So far only the VCO and Computer modules have notes. Files:
 
 - `Modules/<module>-module.md`: names the submodules as labeled on the front panel and lists each submodule's note file.
 - `Modules/<module>-<submodule>-submodule.md`, for example `vco-ring-mod-submodule.md`. Follow the layout and template in [doc-guidelines.md#submodule-notes](doc-guidelines.md#submodule-notes).
@@ -38,7 +38,7 @@ Long or complex content (procedures, circuit theory, full patches) goes in `Arti
 
 General notes about the Eurorack format (power, sizes, and so on) go in `Eurorack/`, not in `Modules/`. [README.md](README.md) links to each one.
 
-The Computer module is a separate, programmable product that has its own ecosystem (see the DivKit video in the README). Keep its notes clearly separated from the analog modules.
+The Computer module is a separate, programmable product that has its own ecosystem (see the DivKit video in the README). Keep its notes clearly separated from the analog modules. It has no submodules, so `Modules/computer-module.md` uses the submodule layout for the whole panel. Name its articles `Articles/computer-<topic>.md`.
 
 ## Writing style
 

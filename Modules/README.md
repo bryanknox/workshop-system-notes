@@ -2,7 +2,7 @@
 
 The Music Thing Modular Workshop System has four physical modules.
 
-This list gives each module and its submodules. The module names used here are from the DIY kit's four PCBs. The submodule names are from the labels printed on the front panel.
+Each module is one of the four PCBs in the DIY kit. Each submodule is a labeled section of the front panel.
 
 From left to right:
 1. [Computer](computer-module.md)

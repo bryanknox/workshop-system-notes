@@ -85,8 +85,6 @@ On a 10-to-16 cable, align the red stripe on both ends.
 
 Perfect Circuit search for power supplies and cables:
 https://www.perfectcircuit.com/catalogsearch/result/?q=Eurorack%20power%20supply%20and%20cable
-The Perfect Circuit pages block automated reading.
-So this note links to single product pages that a web search found.
 
 Sources:
 - The linked product pages

@@ -43,7 +43,7 @@ The Build Guide says: "Computer doesn't do anything - no LEDs - until you put in
 If the LEDs stay off, push the program card button (unconfirmed).
 
 The front USB C socket does not supply power to the Computer.
-See [Power](computer-module.md#power).
+See [Power](../Articles/computer-usb.md#power).
 
 This test shows that the processor, the program card socket, and the LEDs operate (unconfirmed).
 
