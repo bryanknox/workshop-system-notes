@@ -49,6 +49,8 @@ Put the parts in this order:
 The "Components" section is a list of the components on the front panel. It is a quick reference, so it has only names and short tags.
 
 1. Write each panel label exactly, in backticks, for example `FM`.
+   - If you cannot confirm the panel labels, write descriptive names without backticks.
+   - Then put the line "Panel labels and panel order: (unconfirmed)" at the start of the section.
 2. Put the components into these groups, in this order:
    - Controls: knobs, switches, buttons, and trimmers
    - Inputs
