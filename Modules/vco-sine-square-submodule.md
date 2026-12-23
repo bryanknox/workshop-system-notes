@@ -103,7 +103,7 @@ Sources:
 ## Related submodules
 
 - [Ring Mod](vco-ring-mod-submodule.md): the sine outputs connect to its inputs.
-- Mix: the first patch sends a sine output to Mix input 1.
+- [Mix](mix-mix-submodule.md): the first patch sends a sine output to Mix input 1.
 
 ## Background
 

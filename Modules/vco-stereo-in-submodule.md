@@ -68,4 +68,4 @@ Sources:
 - [Ring Mod](vco-ring-mod-submodule.md)
 - [Stompbox](vco-stompbox-submodule.md)
 - Humpback Filters (VCF module)
-- Mix (Mix module)
+- [Mix](mix-mix-submodule.md)

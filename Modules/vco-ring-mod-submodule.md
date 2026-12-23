@@ -71,7 +71,7 @@ Sources:
 
 - [SineSquare Oscillators](vco-sine-square-submodule.md): the sine outputs connect to the inputs.
 - [Stereo In](vco-stereo-in-submodule.md): a source of external audio.
-- Slopes (Mix module): a unipolar control signal for VCA operation.
+- [Slopes](mix-slopes-submodule.md): a unipolar control signal for VCA operation.
 
 ## Background
 

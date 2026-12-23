@@ -15,9 +15,9 @@ From left to right:
    1. Amplifier
    2. 4 Voltages
    3. Humpback Filters
-4. Mix
-   1. Slopes
-   2. Mix
+4. [Mix](mix-module.md)
+   1. [Slopes](mix-slopes-submodule.md)
+   2. [Mix](mix-mix-submodule.md)
 
 Build and test notes:
 - [Computer module tests](computer-module-tests.md)
