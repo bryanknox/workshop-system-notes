@@ -4,7 +4,7 @@ Physical module: [VCO](vco-module.md)
 
 https://www.musicthing.co.uk/Workshop_Quick_Start/#stereo-in
 
-Stereo In connects an external 3.5mm stereo audio source to the system. It boosts the signal to modular level and splits it into left and right mono outputs.
+Stereo In connects an external 3.5mm stereo audio source to the system. It boosts the signal to [modular level](../Eurorack/eurorack-signal-levels.md) and splits it into left and right mono outputs.
 
 ## Contents
 

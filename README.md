@@ -50,3 +50,4 @@ The [Articles](Articles/README.md) folder has procedures and detailed topics, fo
 Notes about the Eurorack format are in the [Eurorack](Eurorack/README.md) folder.
 
 - [Eurorack power](Eurorack/eurorack-power.md): power cables, and the cables that fit the Workshop System.
+- [Eurorack signal levels](Eurorack/eurorack-signal-levels.md): audio, CV, and gate levels, and how modular level compares with line level.
