@@ -51,8 +51,8 @@ Sources:
 | Volume knob | Sets the volume of the `Phones` outputs | It does not change the `L` and `R` outputs. Turn it down before you put on headphones. |
 | `1`, `2` inputs | Audio inputs of the stereo channels | The `Pan 1` and `Pan 2` knobs set their positions. |
 | `3`, `4` inputs | Audio inputs of the mono channels | The signal comes out of both headphone speakers. |
-| `L`, `R` outputs | [Modular-level](../Eurorack/eurorack-signal-levels.md) outputs of the stereo mix | Level: [value missing] |
-| `Phones` outputs | Headphone outputs | The two sockets are identical. They are green (stereo) sockets. |
+| `L`, `R` outputs | [Modular-level](../Eurorack/eurorack-signal-levels.md) outputs of the stereo mix | Level: [value missing]. Do not connect them directly to an amplifier or speakers (unconfirmed). |
+| `Phones` outputs | Outputs for headphones or a speaker | The two green (stereo) sockets are identical. Turn the volume knob down before you connect them. Then turn it up slowly. |
 
 Sources:
 - https://www.musicthing.co.uk/Workshop_Quick_Start/#mix
