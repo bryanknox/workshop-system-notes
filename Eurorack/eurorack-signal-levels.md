@@ -81,7 +81,7 @@ The Workshop System has parts that change the level between line level and modul
 | [Mix submodule](../Modules/mix-mix-submodule.md) `L`, `R` outputs | Modular-level outputs. The big volume knob does not change them. |
 | [Mix submodule](../Modules/mix-mix-submodule.md) `Phones` outputs | Headphone outputs. The big volume knob sets their level. |
 
-At modular levels, both circuits of the Amplifier submodule operate as distortion, fuzz, or overdrive.
+At modular levels, both circuits of the [Amplifier submodule](../Modules/vcf-amplifier-submodule.md) operate as distortion, fuzz, or overdrive.
 
 The output levels of the Workshop System are [value missing].
 The CV ranges of 4 Voltages and Slopes are [value missing].

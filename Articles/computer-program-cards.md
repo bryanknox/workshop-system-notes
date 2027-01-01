@@ -27,6 +27,8 @@ If the Computer does not connect to the laptop, see [Connection problems](comput
 
 This is the "traditional" method. You download the `.uf2` file and copy it to the Computer. You must pull off the main knob to get to the under-knob button.
 
+![The Computer without the main knob, with a callout for the under-knob button](../images/computer-under-knob-button.jpg)
+
 1. Download the `.uf2` file for the program.
 2. Pull off the main knob. The under-knob button is behind it.
 3. Put a program card into the program card socket.

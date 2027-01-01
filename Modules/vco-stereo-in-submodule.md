@@ -4,6 +4,8 @@ Module: [VCO](vco-module.md) | [Quick Start](https://www.musicthing.co.uk/Worksh
 
 Stereo In connects an external 3.5mm stereo audio source to the system. It boosts the signal to [modular level](../Eurorack/eurorack-signal-levels.md) and splits it into left and right mono outputs.
 
+![Stereo In submodule, with callouts for the stereo input, the right output, and the left output](../images/vco-stereo-in-submodule.jpg)
+
 ## Contents
 
 - [Components](#components)
@@ -19,16 +21,16 @@ The sockets have no text labels. Only the input and output arrows identify them.
   - The only green (stereo) socket on the VCO module
   - If the signal is too loud, use the volume control of the source.
 
-**Outputs** (right column, top and bottom)
-- Left output (position unconfirmed): mono audio of the left channel.
+**Outputs** (right column)
+- Right output (top): mono audio of the right channel.
+- Left output (bottom): mono audio of the left channel.
   - With a mono (TS) plug in the input, the signal probably comes out of this output only (unconfirmed).
-- Right output (position unconfirmed): mono audio of the right channel.
 
 Missing values: gain, input impedance.
 
 ## Example patches
 
-- Process external audio: patch an output to the [Ring Mod](vco-ring-mod-submodule.md), a Humpback Filter `IN`, the [Stompbox](vco-stompbox-submodule.md), or a [Mix](mix-mix-submodule.md) input. Quick Start Patch 3 patches an external source into the Ring Mod. Stereo In can supply that source (unconfirmed).
+- Process external audio: patch an output to the [Ring Mod](vco-ring-mod-submodule.md), a Humpback Filter `IN`, the [Stompbox](vco-stompbox-submodule.md), or a [Mix](mix-mix-submodule.md) input. Quick Start Patch 3 patches an external source into the Ring Mod. Stereo In can supply that source.
 - Stereo filter (unconfirmed): patch one output to each Humpback Filter `IN`. Patch the two filter outputs to Mix channels 1 and 2. Pan one channel left and the other channel right.
 
 ## Sources
@@ -42,3 +44,4 @@ Missing values: gain, input impedance.
 - https://schneidersladen.de/en/music-thing-modular-workshop-system-assembled-goldfinger
 - https://www.musicthing.co.uk/images/WS-vco-amp.jpg
 - https://www.musicthing.co.uk/images/WS_VCO_Pot_Positions.jpg
+- The printed labels on the back of the VCO PCB, Rev 1.0.1

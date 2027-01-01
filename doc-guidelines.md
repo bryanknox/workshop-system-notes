@@ -6,6 +6,7 @@ These guidelines are for the Markdown notes in this repo.
 
 - [Structure rules](#structure-rules)
 - [Submodule notes](#submodule-notes)
+- [Images](#images)
 - [Writing rules (STE)](#writing-rules-ste)
 - [Facts and sources](#facts-and-sources)
 - [Link rules](#link-rules)
@@ -45,17 +46,18 @@ Put the parts in this order:
 1. The heading `# <Name> submodule`. Use the name from the panel label.
 2. One line with a link to the module note and a link to the Quick Start section of the submodule.
 3. The introduction. See [Introduction](#introduction).
-4. `## Contents`. A submodule note always has a "Contents" section, also when it has fewer than 4 `##` sections.
-5. `## Components`. See [Components section](#components-section).
-6. Additional sections, only if necessary. See [Additional sections](#additional-sections).
-7. `## Sources`. List the source URLs of the full note. Write each URL one time.
+4. An image of the submodule. See [Images](#images).
+5. `## Contents`. A submodule note always has a "Contents" section, also when it has fewer than 4 `##` sections.
+6. `## Components`. See [Components section](#components-section).
+7. Additional sections, only if necessary. See [Additional sections](#additional-sections).
+8. `## Sources`. List the source URLs of the full note. Write each URL one time.
 
 Write each fact one time, in the part where the reader looks for it first.
 Link to another submodule where a component or a patch first mentions it. Do not add a list of related submodules.
 
 ### Introduction
 
-The introduction is the text between the link line and "Contents". It has no heading.
+The introduction is the text between the link line and the image. It has no heading.
 
 1. Write one to four short sentences.
 2. Tell what the submodule does first.
@@ -78,7 +80,7 @@ The "Components" section lists each component on the front panel and tells what 
 4. Write the name, the tags or the position, a colon, and the function on one line. For a socket, include the signal type: audio, CV, or pulse.
 5. Put other facts in an indented list below the component:
    - Ranges and specs
-   - The important positions of a knob or a switch, for example "12 o'clock: off"
+   - The important positions of a knob or a switch, for example "12 o'clock: off". For a switch with three positions, write "up", "center", and "down", not "middle".
    - Normalled connections, for example "Normalled from the sine output of the other oscillator."
    - Notes about use
 6. Add an indented item only if it gives a new fact. Keep each item to one line if possible.
@@ -142,6 +144,8 @@ Module: [<Module>](<module>-module.md) | [Quick Start](https://www.musicthing.co
 
 <Introduction: what the submodule does, then the background.>
 
+![<Name> submodule, with callouts for <components>](../images/<module>-<submodule>-submodule.jpg)
+
 ## Contents
 
 - [Components](#components)
@@ -175,6 +179,43 @@ Missing values: <value>, <value>.
 - <URL>
 ```
 
+## Images
+
+1. Put all images in `images/`, at the repo root. Use lowercase words with hyphens for the file name.
+2. Give the image of a module or submodule the same file name as its note, for example `vco-ring-mod-submodule.jpg`.
+3. Use Markdown image syntax and a relative link, for example `![<alt text>](../images/<name>.jpg)`.
+4. Write alt text that tells what the image shows, and which components have callouts.
+5. Add a callout only to a component that has no text label on the panel. Use the same name as in the note.
+6. If an image has a background area around the photo, make it dark, with light text. Do not use a white background.
+7. Do not show an unconfirmed fact in an image.
+8. Keep the text complete. A reader who cannot see the image must get the same facts.
+9. Do not put an original phone photo in the repo. It can contain a GPS position.
+
+### Make or change an image
+
+`full-panel.jpg`, `full-panel-no-knobs.jpg`, and `amplifier-close-up.jpg` are the base photos. A script makes the other images from them.
+The script needs [uv](https://docs.astral.sh/uv/).
+
+1. Change the crop or the callouts in [module-images.json](scripts/module-images.json). The start of [build-module-images.py](scripts/build-module-images.py) describes the data.
+2. Build the image:
+
+   ```bash
+   uv run scripts/build-module-images.py vco-ring-mod-submodule
+   ```
+
+   Without a name, the script builds all images.
+3. Open the image. Make sure that each callout is on the correct component.
+
+### Remove metadata
+
+Do this before you commit a new or changed image:
+
+```bash
+python scripts/strip-image-metadata.py
+```
+
+The [script](scripts/strip-image-metadata.py) removes GPS positions and other metadata from the JPEG and PNG images in the repo. It does not change the pixels.
+
 ## Writing rules (STE)
 
 Use Simplified Technical English (STE). The [technical-english skill](.claude/skills/technical-english/SKILL.md) has the rules.
@@ -187,6 +228,7 @@ Do not change quotes, panel labels, specs, code, URLs, paths, commands, or error
 1. Write facts in your own words. Do not copy long text from a source.
 2. Put the source URLs in a `Source:` or `Sources:` line at the end of the section. In a submodule note, put them in the `## Sources` section.
 3. Write `(unconfirmed)` after a fact or a guess that has no authoritative source.
+   - A test or an observation by the repo owner on the hardware is an authoritative source. Do not write `(unconfirmed)` after a fact that it confirms.
 4. Write `[value missing]` when a fact is missing. Do not guess. In a submodule note, use the "Missing values:" line of the [Components section](#components-section).
 
 ## Link rules
@@ -219,6 +261,7 @@ A link with a SHA always shows the version that the note describes.
 2. Update the folder `README.md` when you add, rename, or remove a note.
 3. Update the "Contents" section when you change a `##` heading.
 4. Check the links after each change.
+5. Run `python scripts/strip-image-metadata.py --check` before each commit that adds or changes an image.
 
 ### Check the links
 
@@ -226,7 +269,7 @@ Run this script from the repo root in Git Bash. It shows each relative link that
 
 ```bash
 git ls-files -co --exclude-standard '*.md' | while read -r f; do
-  grep -oE '\]\([^)#<]+' "$f" | cut -c3- | grep -v '^http' | sort -u |
+  grep -oE '\]\([^)#<]+[)#]' "$f" | sed 's/^](//; s/.$//' | grep -v '^http' | sort -u |
     while read -r l; do [ -e "$(dirname "$f")/$l" ] || echo "$f -> $l"; done
 done
 ```

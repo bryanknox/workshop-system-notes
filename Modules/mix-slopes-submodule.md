@@ -4,6 +4,8 @@ Module: [Mix](mix-module.md) | [Quick Start](https://www.musicthing.co.uk/Worksh
 
 Slopes has two voltage-controlled slopes. Use them as envelopes, LFOs, or glides. The circuit is loosely based on the [Serge VCS](https://www.timstinchcombe.co.uk/index.php?pge=vcs) (Voltage Controlled Slopes).
 
+![Slopes submodule, with callouts for the Time knobs, the Shape switches, the LEDs, the inputs, and the outputs](../images/mix-slopes-submodule.jpg)
+
 ## Contents
 
 - [Components](#components)
@@ -17,7 +19,7 @@ Slopes has two voltage-controlled slopes. Use them as envelopes, LFOs, or glides
 The two slopes are in mirror positions:
 - Top slope: the knob is at the top of the submodule. The response is linear.
 - Bottom slope: the knob is at the bottom of the submodule. The response is exponential, so it is faster.
-- The input and output sockets are in a block of four at the center. The top row is the top slope (unconfirmed).
+- The input and output sockets are in a block of four at the center. The top row is the top slope, and the bottom row is the bottom slope.
 
 Each slope has:
 
@@ -26,11 +28,13 @@ Each slope has:
   - In Falling mode, it sets the decay time.
 - Shape switch (no panel label), the left switch: selects Rise, Up/Down, or Falling mode.
   - Each position has a shape symbol: straight lines on the top slope, curves on the bottom slope.
-  - Which position selects which mode: (unconfirmed)
+  - Up: Rise
+  - Center: Up/Down
+  - Down: Falling
 - `Loop` / `Blip` switch, the right switch: selects how the slope operates.
   - `Loop` (up): the slope repeats and operates as an LFO.
-  - Out of `Loop`: the slope operates as an envelope generator.
-  - `Blip` (down): possibly momentary, and starts one slope (unconfirmed).
+  - Center (out of `Loop`): the slope operates as an envelope generator.
+  - `Blip` (down): momentary. It starts one slope (unconfirmed).
 
 **Inputs**
 - `CV` input: CV that changes the time of the slope (unconfirmed).
@@ -42,7 +46,7 @@ Each slope has:
 - Output (no panel label) (center block, right column): unipolar CV.
 
 **Other**
-- LEDs (no panel label), two between the switches: show the activity of the slope (unconfirmed).
+- LEDs (no panel label), two between the switches: show the activity of the slope.
 - Response traces (on the back): cut or close them to change the linear or exponential response.
 
 Missing values: time range, `CV` input range, output level.
@@ -55,8 +59,8 @@ Missing values: time range, `CV` input range, output level.
 
 ## Example patches
 
-- Envelope: patch a pulse output of the [Computer](computer-module.md) to the input. Set the shape switch to Falling. Use the Time knob to set the decay time.
-- LFO: set the `Loop` / `Blip` switch to `Loop`. Use the shape switch to set the shape of the LFO.
+- Envelope: patch a pulse output of the [Computer](computer-module.md) to the input. Set the Shape switch to Falling (down). Use the Time knob to set the decay time.
+- LFO: set the `Loop` / `Blip` switch to `Loop`. Use the Shape switch to set the shape of the LFO.
 - Modulate the time: patch a voltage from 4 Voltages (VCF module) to the `CV` input (unconfirmed).
 
 ## Troubleshooting
@@ -83,3 +87,4 @@ Power check. Do these steps on the top slope and on the bottom slope:
 - https://www.musicthing.co.uk/images/WS-filt-slope.jpg
 - https://www.musicthing.co.uk/images/slopes-looping.jpg
 - https://www.musicthing.co.uk/images/WS_build_mix.jpg
+- The printed labels on the back of the Mix PCB ("Envelope and Mix", Rev 1.0.0)

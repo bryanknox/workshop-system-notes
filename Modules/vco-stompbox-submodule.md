@@ -4,6 +4,8 @@ Module: [VCO](vco-module.md) | [Quick Start](https://www.musicthing.co.uk/Worksh
 
 Stompbox is a send-and-return loop for guitar pedals. It puts a pedal or an effects unit into a patch.
 
+![Stompbox submodule, with callouts for the input and the output](../images/vco-stompbox-submodule.jpg)
+
 ## Contents
 
 - [Components](#components)

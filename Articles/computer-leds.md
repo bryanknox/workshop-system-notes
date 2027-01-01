@@ -21,6 +21,8 @@ The ComputerCard library gives each LED an index number from 0 to 5:
 4 5
 ```
 
+![The six LEDs of the Computer, with the index number on each LED](../images/computer-leds.jpg)
+
 Source: https://github.com/TomWhitwell/Workshop_Computer/tree/a4e52be01b57a4e3fc36015c7c3637f43aabdd87/Demonstrations%2BHelloWorlds/PicoSDK/ComputerCard
 
 ## Brightness

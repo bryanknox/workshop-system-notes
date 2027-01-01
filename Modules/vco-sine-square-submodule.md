@@ -4,6 +4,8 @@ Module: [VCO](vco-module.md) | [Quick Start](https://www.musicthing.co.uk/Worksh
 
 The SineSquare Oscillators submodule has two analog 1 volt-per-octave oscillators. Each oscillator has a sine output and a square output. The circuit is a triangle-core oscillator, based on synth circuits from the 1970s. It is temperature compensated and good for FM.
 
+![SineSquare Oscillators submodule, with callouts for the Frequency knobs, the calibration trimmers, and the symbols of the square and sine outputs](../images/vco-sine-square-submodule.jpg)
+
 ## Contents
 
 - [Components](#components)
@@ -16,13 +18,13 @@ The SineSquare Oscillators submodule has two analog 1 volt-per-octave oscillator
 The two oscillators are in mirror positions:
 - Oscillator One (top): the knobs are at the top of the panel.
 - Oscillator Two (bottom): the knobs are at the bottom of the panel.
-- The sockets are in two rows at the center. The top row is Oscillator One (unconfirmed).
+- The sockets are in two rows at the center. The top row is Oscillator One, and the bottom row is Oscillator Two.
 
 Each oscillator has:
 
 **Controls**
 - Frequency knob (no panel label), the large knob: sets the pitch.
-- `Fine` knob: makes small changes to the pitch (unconfirmed).
+- `Fine` knob: makes small changes to the pitch.
 - `FM` knob: sets the quantity of frequency modulation from the `FM` input.
   - Fully down: no FM
 - Calibration trimmer (no panel label): sets the 1 volt-per-octave tracking. See [Calibration](#calibration).
@@ -36,7 +38,7 @@ Each oscillator has:
 **Outputs**
 - Square output (square wave symbol): audio.
 - Sine output (sine wave symbol): audio.
-  - Also connects to an input of the [Ring Mod](vco-ring-mod-submodule.md). It is not known if this is a normalled connection (unconfirmed).
+  - Also normalled to an input of the [Ring Mod](vco-ring-mod-submodule.md).
 
 Missing values: Frequency knob range, `Fine` knob range, output levels.
 
@@ -71,3 +73,4 @@ For the build and test notes, see [VCO module tests](vco-module-tests.md#calibra
 - https://www.musicthing.co.uk/images/WS-vco-amp.jpg
 - https://www.musicthing.co.uk/images/WS-vco-stomp.jpg
 - https://www.musicthing.co.uk/images/WS_VCO_Pot_Positions.jpg
+- The printed labels on the back of the VCO PCB, Rev 1.0.1

@@ -4,6 +4,8 @@ Module: [Mix](mix-module.md) | [Quick Start](https://www.musicthing.co.uk/Worksh
 
 Mix is a four-channel stereo mixer with two headphone amplifiers. Channels 1 and 2 have pan controls. Channels 3 and 4 are mono.
 
+![Mix submodule, with a callout for the Volume knob](../images/mix-mix-submodule.jpg)
+
 ## Contents
 
 - [Components](#components)
@@ -16,8 +18,8 @@ Mix is a four-channel stereo mixer with two headphone amplifiers. Channels 1 and
 **Controls**
 - `1`, `2`, `3` knobs (left column, top to bottom) and `4` knob (right column, bottom): set the level of each channel.
 - `Pan 1`, `Pan 2` knobs (right column, top and middle): set the position of channel 1 or 2 between left and right.
-  - 12 o'clock: center (unconfirmed)
-- Volume knob (no panel label), the large knob at the bottom (position unconfirmed): sets the volume of the `Phones` outputs.
+  - 12 o'clock: center
+- Volume knob (no panel label), the large knob at the bottom: sets the volume of the `Phones` outputs.
   - It does not change the `L` and `R` outputs.
   - Turn it down before you put on headphones.
 

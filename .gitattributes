@@ -17,3 +17,8 @@
 # This keeps committed content and working-tree files consistent for clones on any platform.
 # Also needs `end_of_line = lf` settings in .editorconfig.
 * eol=lf
+
+# Images are binary. Do not change their bytes.
+*.jpg binary
+*.jpeg binary
+*.png binary

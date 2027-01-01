@@ -1,0 +1,200 @@
+{
+  "photos": {
+    "knobs": "full-panel.jpg",
+    "no-knobs": "full-panel-no-knobs.jpg",
+    "amplifier-close-up": "amplifier-close-up.jpg"
+  },
+  "regions": {
+    "computer": [[0, 0], [507, 0], [507, 1187], [566, 1255], [566, 1639], [0, 1639]],
+    "sine-square": [[507, 0], [1029, 0], [1029, 1181], [969, 1255], [969, 1639], [566, 1639], [566, 1255], [507, 1187]],
+    "stereo-in": [[1029, 0], [1293, 0], [1293, 470], [1029, 470]],
+    "ring-mod": [[1029, 470], [1293, 470], [1293, 828], [1029, 828]],
+    "stompbox": [[1029, 828], [1293, 828], [1293, 1639], [969, 1639], [969, 1255], [1029, 1181]],
+    "amplifier": [[1293, 0], [1566, 0], [1566, 453], [1547, 513], [1547, 644], [1293, 644]],
+    "4-voltages": [[1293, 644], [1547, 644], [1550, 1170], [1606, 1258], [1606, 1639], [1293, 1639]],
+    "humpback-filters": [[1566, 0], [2025, 0], [2025, 458], [2069, 530], [2069, 1181], [2012, 1255], [2012, 1639], [1606, 1639], [1606, 1258], [1550, 1170], [1547, 513], [1566, 453]],
+    "slopes": [[2025, 0], [2333, 0], [2333, 1639], [2012, 1639], [2012, 1255], [2069, 1181], [2069, 530], [2025, 458]],
+    "mix": [[2333, 0], [2720, 0], [2720, 1639], [2333, 1639]],
+    "vco-module": [[507, 0], [1293, 0], [1293, 1639], [566, 1639], [566, 1255], [507, 1187]],
+    "vcf-module": [[1293, 0], [2025, 0], [2025, 458], [2069, 530], [2069, 1181], [2012, 1255], [2012, 1639], [1293, 1639]],
+    "mix-module": [[2025, 0], [2720, 0], [2720, 1639], [2012, 1639], [2012, 1255], [2069, 1181], [2069, 530], [2025, 458]],
+    "amplifier-close-up": [[77, 0], [760, 0], [760, 1100], [708, 1270], [711, 1612], [78, 1612]]
+  },
+  "images": [
+    {
+      "name": "modules",
+      "photo": "knobs",
+      "crop": [0, 0, 2720, 1640],
+      "height": 600,
+      "outlines": [
+        {"region": "computer", "color": "#ff7a1a", "label": "Computer", "at": [331, 1358]},
+        {"region": "vco-module", "color": "#4db2ff", "label": "VCO", "at": [769, 1060]},
+        {"region": "vcf-module", "color": "#5fd35f", "label": "VCF", "at": [1807, 1027]},
+        {"region": "mix-module", "color": "#ff6fb5", "label": "Mix", "at": [2406, 1148]}
+      ]
+    },
+    {
+      "name": "vco-module",
+      "photo": "knobs",
+      "crop": [497, 0, 1303, 1640],
+      "height": 760,
+      "focus": "vco-module",
+      "outlines": [
+        {"region": "sine-square", "color": "#ff7a1a"},
+        {"region": "stereo-in", "color": "#4db2ff"},
+        {"region": "ring-mod", "color": "#5fd35f"},
+        {"region": "stompbox", "color": "#ff6fb5"}
+      ]
+    },
+    {
+      "name": "vcf-module",
+      "photo": "knobs",
+      "crop": [1283, 0, 2079, 1640],
+      "height": 760,
+      "focus": "vcf-module",
+      "outlines": [
+        {"region": "amplifier", "color": "#ff7a1a"},
+        {"region": "4-voltages", "color": "#4db2ff"},
+        {"region": "humpback-filters", "color": "#5fd35f"}
+      ]
+    },
+    {
+      "name": "mix-module",
+      "photo": "knobs",
+      "crop": [2002, 0, 2720, 1640],
+      "height": 760,
+      "focus": "mix-module",
+      "outlines": [
+        {"region": "slopes", "color": "#ff7a1a"},
+        {"region": "mix", "color": "#4db2ff"}
+      ]
+    },
+    {
+      "name": "vco-sine-square-submodule",
+      "photo": "knobs",
+      "crop": [497, 0, 1039, 1640],
+      "height": 800,
+      "focus": "sine-square",
+      "callouts": [
+        {"text": "Frequency knob", "side": "left", "targets": [[771, 248, 192]]},
+        {"text": "Calibration trimmer", "side": "left", "targets": [[757, 466, 26]]},
+        {"text": "Square outputs", "side": "right", "targets": [[836, 669, 33]], "y": 569},
+        {"text": "Sine outputs", "side": "right", "targets": [[966, 669, 33]]},
+        {"text": "Calibration trimmer", "side": "left", "targets": [[757, 1193, 26]]},
+        {"text": "Frequency knob", "side": "left", "targets": [[766, 1441, 192]]}
+      ]
+    },
+    {
+      "name": "vco-stereo-in-submodule",
+      "photo": "knobs",
+      "crop": [1019, 0, 1303, 480],
+      "height": 420,
+      "focus": "stereo-in",
+      "callouts": [
+        {"text": "Stereo input", "side": "left", "targets": [[1092, 221, 55]]},
+        {"text": "Right output", "side": "right", "targets": [[1222, 221, 55]]},
+        {"text": "Left output", "side": "right", "targets": [[1222, 400, 55]]}
+      ]
+    },
+    {
+      "name": "vco-ring-mod-submodule",
+      "photo": "knobs",
+      "crop": [1019, 460, 1303, 838],
+      "height": 320,
+      "focus": "ring-mod",
+      "callouts": [
+        {"text": "Audio input", "side": "left", "targets": [[1092, 576, 55]]},
+        {"text": "Modulation input", "side": "left", "targets": [[1092, 755, 55]]},
+        {"text": "Output", "side": "right", "targets": [[1222, 755, 55]]}
+      ]
+    },
+    {
+      "name": "vco-stompbox-submodule",
+      "photo": "knobs",
+      "crop": [959, 818, 1303, 1640],
+      "height": 560,
+      "focus": "stompbox",
+      "callouts": [
+        {"text": "Input", "side": "left", "targets": [[1094, 933, 55]]},
+        {"text": "Output", "side": "right", "targets": [[1223, 933, 55]]}
+      ]
+    },
+    {
+      "name": "vcf-amplifier-submodule",
+      "photo": "amplifier-close-up",
+      "crop": [50, 0, 970, 1640],
+      "height": 560,
+      "focus": "amplifier-close-up",
+      "callouts": [
+        {"text": "LEDs", "side": "right", "targets": [[602, 625, 58], [540, 490, 58], [407, 413, 58], [242, 425, 58]], "y": 560, "line_to": "first"},
+        {"text": "Gain knob", "side": "left", "targets": [[312, 685, 215]]},
+        {"text": "Input", "side": "left", "targets": [[225, 1450, 132]]},
+        {"text": "Output", "side": "right", "targets": [[548, 1450, 132]]}
+      ]
+    },
+    {
+      "name": "mix-slopes-submodule",
+      "photo": "knobs",
+      "crop": [2002, 0, 2343, 1640],
+      "height": 800,
+      "focus": "slopes",
+      "callouts": [
+        {"text": "Time knob", "side": "left", "targets": [[2150, 212, 102]]},
+        {"text": "Shape switch", "side": "left", "targets": [[2131, 405, 46]]},
+        {"text": "LEDs", "side": "right", "targets": [[2178, 348, 2227, 463]], "y": 684},
+        {"text": "Inputs", "side": "left", "targets": [[2138, 755, 55], [2138, 934, 55]]},
+        {"text": "Outputs", "side": "right", "targets": [[2269, 755, 55], [2269, 934, 55]]},
+        {"text": "Shape switch", "side": "left", "targets": [[2131, 1289, 46]]},
+        {"text": "LEDs", "side": "right", "targets": [[2178, 1231, 2227, 1346]], "y": 1568},
+        {"text": "Time knob", "side": "left", "targets": [[2148, 1468, 102]]}
+      ]
+    },
+    {
+      "name": "mix-mix-submodule",
+      "photo": "knobs",
+      "crop": [2323, 0, 2720, 1640],
+      "height": 700,
+      "focus": "mix",
+      "callouts": [
+        {"text": "Volume knob", "side": "left", "targets": [[2529, 1441, 192]]}
+      ]
+    },
+    {
+      "name": "computer-module",
+      "photo": "knobs",
+      "crop": [0, 0, 576, 1640],
+      "height": 800,
+      "focus": "computer",
+      "callouts": [
+        {"text": "Main knob", "side": "right", "targets": [[246, 245, 192]]},
+        {"text": "USB C socket", "side": "left", "targets": [[9, 1216, 57, 1340]]},
+        {"text": "LEDs", "side": "left", "targets": [[1, 1364, 113, 1541]]},
+        {"text": "Program card button", "side": "right", "targets": [[446, 1499, 29]]},
+        {"text": "Program card socket", "side": "right", "targets": [[188, 1473, 373, 1523]], "y": 1579}
+      ]
+    },
+    {
+      "name": "computer-under-knob-button",
+      "photo": "no-knobs",
+      "crop": [0, 0, 520, 460],
+      "height": 360,
+      "callouts": [
+        {"text": "Under-knob button", "side": "right", "targets": [[366, 190, 31]]}
+      ]
+    },
+    {
+      "name": "computer-leds",
+      "photo": "no-knobs",
+      "crop": [0, 1200, 400, 1560],
+      "height": 400,
+      "marks": [
+        {"text": "0", "at": [28, 1393]},
+        {"text": "1", "at": [88, 1393]},
+        {"text": "2", "at": [28, 1452]},
+        {"text": "3", "at": [88, 1452]},
+        {"text": "4", "at": [28, 1509]},
+        {"text": "5", "at": [88, 1509]}
+      ]
+    }
+  ]
+}

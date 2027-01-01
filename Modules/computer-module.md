@@ -4,6 +4,8 @@
 
 The Computer is a programmable module that makes and changes audio, CV, and pulses. It runs a program from a program card. Each program sets the function of the controls, the sockets, and the LEDs. The Computer has no submodules.
 
+![Computer module, with callouts for the Main knob, the USB C socket, the LEDs, the program card socket, and the program card button](../images/computer-module.jpg)
+
 ## Contents
 
 - [Components](#components)
@@ -14,7 +16,7 @@ The Computer is a programmable module that makes and changes audio, CV, and puls
 
 ## Components
 
-The sockets are in three rows of four. In each row, the two left sockets are inputs and the two right sockets are outputs. The numbers 1 and 2 go from left to right (unconfirmed).
+The sockets are in three rows of four. In each row, the two left sockets are inputs and the two right sockets are outputs. The output numbers 1 and 2 go from left to right. The input numbers probably use the same order (unconfirmed).
 
 **Controls**
 - Main knob (no panel label), the large knob at the top: the program sets the function.
@@ -25,7 +27,7 @@ The sockets are in three rows of four. In each row, the two left sockets are inp
 - `X` knob, `Y` knob: the program sets the function.
   - A program reads a value from 0 to 4095.
 - `Z` switch: the program sets the function.
-  - Up and middle: the switch stays in position.
+  - Up and center: the switch stays in position.
   - Down: momentary
 - Program card button (no panel label): restarts the Computer (unconfirmed).
   - Some methods to write a program use it.
@@ -95,3 +97,4 @@ A program can detect a cable in each of the six inputs. The Computer sends a sig
 - Raspberry Pi RP2040 datasheet, release 13, build date 2026-11-19: https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf
 - https://www.musicthing.co.uk/images/900-full-nocase.jpg
 - https://www.musicthing.co.uk/images/WS-vco-stomp.jpg
+- The printed labels on the back of the Computer PCB, Rev 1.1.0
