@@ -1,78 +1,51 @@
 # Slopes submodule
 
-Physical module: [Mix](mix-module.md)
+Module: [Mix](mix-module.md) | [Quick Start](https://www.musicthing.co.uk/Workshop_Quick_Start/#slopes)
 
-https://www.musicthing.co.uk/Workshop_Quick_Start/#slopes
-
-Slopes has two voltage-controlled slopes. Use them as envelopes, LFOs, or glides.
+Slopes has two voltage-controlled slopes. Use them as envelopes, LFOs, or glides. The circuit is loosely based on the [Serge VCS](https://www.timstinchcombe.co.uk/index.php?pge=vcs) (Voltage Controlled Slopes).
 
 ## Contents
 
 - [Components](#components)
-- [Component descriptions](#component-descriptions)
-- [Specs](#specs)
 - [Alternate uses](#alternate-uses)
 - [Example patches](#example-patches)
-- [Calibration](#calibration)
-- [Related submodules](#related-submodules)
 - [Troubleshooting](#troubleshooting)
-- [Background](#background)
+- [Sources](#sources)
 
 ## Components
 
-The submodule has two slopes. Their components are in mirror positions:
-- Top slope: the knob is at the top of the submodule.
-- Bottom slope: the knob is at the bottom of the submodule.
-- The input and output sockets of the two slopes are in a block of four at the center. The top row is the top slope (unconfirmed).
+The two slopes are in mirror positions:
+- Top slope: the knob is at the top of the submodule. The response is linear.
+- Bottom slope: the knob is at the bottom of the submodule. The response is exponential, so it is faster.
+- The input and output sockets are in a block of four at the center. The top row is the top slope (unconfirmed).
 
 Each slope has:
 
-Controls:
-- Time knob (no panel label). The large knob.
-- Shape switch (no panel label). The left switch. Each position has a shape symbol.
-- `Loop` / `Blip` switch. The right switch.
+**Controls**
+- Time knob (no panel label), the large knob: sets the time of the slope.
+  - In Falling mode, it sets the decay time.
+- Shape switch (no panel label), the left switch: selects Rise, Up/Down, or Falling mode.
+  - Each position has a shape symbol: straight lines on the top slope, curves on the bottom slope.
+  - Which position selects which mode: (unconfirmed)
+- `Loop` / `Blip` switch, the right switch: selects how the slope operates.
+  - `Loop` (up): the slope repeats and operates as an LFO.
+  - Out of `Loop`: the slope operates as an envelope generator.
+  - `Blip` (down): possibly momentary, and starts one slope (unconfirmed).
 
-Inputs:
-- `CV` input
-- Input (no panel label). Left column of the center block.
+**Inputs**
+- `CV` input: CV that changes the time of the slope (unconfirmed).
+- Input (no panel label) (center block, left column): a pulse or a changing voltage.
+  - Falling: a short pulse starts a full slope.
+  - Rise and Up/Down: the output rises only while the pulse is on.
 
-Outputs:
-- Output (no panel label). Right column of the center block.
+**Outputs**
+- Output (no panel label) (center block, right column): unipolar CV.
 
-Other:
-- LEDs (no panel label): two, between the switches
-- Response traces (on the back)
+**Other**
+- LEDs (no panel label), two between the switches: show the activity of the slope (unconfirmed).
+- Response traces (on the back): cut or close them to change the linear or exponential response.
 
-Sources:
-- https://www.musicthing.co.uk/images/WS-filt-slope.jpg
-- https://www.musicthing.co.uk/images/slopes-looping.jpg
-- https://www.musicthing.co.uk/images/WS_build_mix.jpg
-
-## Component descriptions
-
-| Component | Function | Range or notes |
-|---|---|---|
-| Time knob | Sets the time of the slope. In Falling mode, it sets the decay time. | Range: [value missing] |
-| Shape switch | Selects the mode: Rise, Up/Down, or Falling | Which position selects which mode: (unconfirmed). The symbols of the top slope are straight lines. The symbols of the bottom slope are curves. |
-| `Loop` / `Blip` switch | At `Loop` (up), the slope repeats and operates as an LFO. Out of `Loop`, the slope operates as an envelope generator. | `Blip` is the down position. It is possibly momentary and starts one slope (unconfirmed). |
-| `CV` input | CV input that changes the time of the slope (unconfirmed) | Level: [value missing] |
-| Input | Input for a pulse or a changing voltage | A short pulse starts a full slope only in Falling mode. In Rise and Up/Down, the output rises only while the pulse is on. |
-| Output | CV output of the slope | Unipolar. Level: [value missing] |
-| LEDs | Show the activity of the slope (unconfirmed) | The LEDs can flicker when you touch the switch. |
-| Response traces | Change the response of the slope | Cut or close the traces on the back of the board. See [Background](#background). |
-
-Sources:
-- https://www.musicthing.co.uk/Workshop_Quick_Start/#slopes
-- https://www.musicthing.co.uk/Workshop_Quick_Start/#turning-it-on
-- https://www.musicthing.co.uk/Workshop_Quick_Start/#ring-mod
-- https://www.musicthing.co.uk/Workshop_Quick_Start/#modifying-and-personalising-your-system
-- https://www.musicthing.co.uk/Workshop_System_Build_Guide/#understanding-switches
-
-## Specs
-
-- Time range: [value missing]
-- Output level: [value missing]
-- `CV` input range: [value missing]
+Missing values: time range, `CV` input range, output level.
 
 ## Alternate uses
 
@@ -80,31 +53,11 @@ Sources:
 - Envelope follower: Slopes can operate as a simple envelope follower.
 - VCA control: patch the output to the bottom input of the [Ring Mod](vco-ring-mod-submodule.md). The Ring Mod then operates as a simple VCA.
 
-Sources:
-- https://www.musicthing.co.uk/Workshop_Quick_Start/#slopes
-- https://www.musicthing.co.uk/Workshop_Quick_Start/#ring-mod
-
 ## Example patches
 
 - Envelope: patch a pulse output of the [Computer](computer-module.md) to the input. Set the shape switch to Falling. Use the Time knob to set the decay time.
 - LFO: set the `Loop` / `Blip` switch to `Loop`. Use the shape switch to set the shape of the LFO.
-- Modulate the time: patch a voltage from 4 Voltages to the `CV` input (unconfirmed).
-
-Sources:
-- https://www.musicthing.co.uk/Workshop_Quick_Start/#slopes
-- https://www.musicthing.co.uk/Workshop_Quick_Start/#modifying-and-personalising-your-system
-
-## Calibration
-
-Slopes needs no calibration. The calibration page lists only the Computer and the SineSquare Oscillators.
-
-Source: https://www.musicthing.co.uk/Workshop_System_Calibration/#what-do-i-need-to-calibrate
-
-## Related submodules
-
-- [Computer](computer-module.md): a source of pulses to start the slopes.
-- [Ring Mod](vco-ring-mod-submodule.md): a Slopes output makes it operate as a VCA.
-- 4 Voltages (VCF module): a source of voltages for Slopes.
+- Modulate the time: patch a voltage from 4 Voltages (VCF module) to the `CV` input (unconfirmed).
 
 ## Troubleshooting
 
@@ -119,16 +72,14 @@ Power check. Do these steps on the top slope and on the bottom slope:
 | The LEDs flicker when you touch the switch | This is normal. |
 | Slopes operates very strangely | An LED is possibly installed in the wrong direction. |
 
-Sources:
-- https://www.musicthing.co.uk/Workshop_Quick_Start/#turning-it-on
-- https://www.musicthing.co.uk/Workshop_System_Build_Guide/#troubleshooting
+## Sources
 
-## Background
-
-The circuit is loosely based on the Serge VCS (Voltage Controlled Slopes). The top slope is linear. The bottom slope is exponential, so it responds faster. Cut or close the traces on the back of the board to change these responses.
-
-Background article about the Serge VCS: https://www.timstinchcombe.co.uk/index.php?pge=vcs
-
-Sources:
 - https://www.musicthing.co.uk/Workshop_Quick_Start/#slopes
+- https://www.musicthing.co.uk/Workshop_Quick_Start/#turning-it-on
+- https://www.musicthing.co.uk/Workshop_Quick_Start/#ring-mod
 - https://www.musicthing.co.uk/Workshop_Quick_Start/#modifying-and-personalising-your-system
+- https://www.musicthing.co.uk/Workshop_System_Build_Guide/#understanding-switches
+- https://www.musicthing.co.uk/Workshop_System_Build_Guide/#troubleshooting
+- https://www.musicthing.co.uk/images/WS-filt-slope.jpg
+- https://www.musicthing.co.uk/images/slopes-looping.jpg
+- https://www.musicthing.co.uk/images/WS_build_mix.jpg

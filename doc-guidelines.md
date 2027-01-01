@@ -43,67 +43,73 @@ Submodules are very different. Use the parts below, but select the layout of eac
 Put the parts in this order:
 
 1. The heading `# <Name> submodule`. Use the name from the panel label.
-2. The module line `Physical module: [<Module>](<module>-module.md)`.
-3. The Quick Start URL with the submodule anchor, for example `https://www.musicthing.co.uk/Workshop_Quick_Start/#ring-mod`.
-4. A brief description of one or two sentences. Tell what the submodule does, not how the circuit operates.
-5. `## Contents`. A submodule note always has a "Contents" section, also when it has fewer than 4 `##` sections.
-6. `## Components`. See [Components section](#components-section).
-7. `## Component descriptions`. See [Component descriptions section](#component-descriptions-section).
-8. Additional sections, only if necessary. See [Additional sections](#additional-sections).
+2. One line with a link to the module note and a link to the Quick Start section of the submodule.
+3. The introduction. See [Introduction](#introduction).
+4. `## Contents`. A submodule note always has a "Contents" section, also when it has fewer than 4 `##` sections.
+5. `## Components`. See [Components section](#components-section).
+6. Additional sections, only if necessary. See [Additional sections](#additional-sections).
+7. `## Sources`. List the source URLs of the full note. Write each URL one time.
+
+Write each fact one time, in the part where the reader looks for it first.
+Link to another submodule where a component or a patch first mentions it. Do not add a list of related submodules.
+
+### Introduction
+
+The introduction is the text between the link line and "Contents". It has no heading.
+
+1. Write one to four short sentences.
+2. Tell what the submodule does first.
+3. Then give the background, if it is known: the circuit design, the designer, and links to articles.
+4. Put a longer background in `Articles/`, and link to it.
 
 ### Components section
 
-The "Components" section is a list of the components on the front panel. It is a quick reference, so it has only names and short tags.
+The "Components" section lists each component on the front panel and tells what it does.
 
 1. Write each panel label exactly, in backticks, for example `FM`.
    - If you cannot confirm the panel labels, write descriptive names without backticks.
    - Then put the line "Panel labels and panel order: (unconfirmed)" at the start of the section.
-2. Put the components into these groups, in this order:
-   - Controls: knobs, switches, buttons, and trimmers
-   - Inputs
-   - Outputs
-   - Other: LEDs, connectors, and components under the panel or on the back
+2. Put the components into these groups, in this order. Use a bold line for each group name.
+   - **Controls**: knobs, switches, buttons, and trimmers
+   - **Inputs**
+   - **Outputs**
+   - **Other**: LEDs, connectors, and components under the panel or on the back
 3. In each group, list the components in panel order, from top to bottom.
-4. If the descriptions have `###` headings, make each item a link to its heading.
-5. If the submodule has two or more identical units, list the components one time. Write "Each <unit> has:". Then give the position of each unit, for example "Oscillator One (top)".
-6. Write "input" and "output". Do not use arrows.
-7. Add a tag after the name of these components:
+4. Write the name, the tags or the position, a colon, and the function on one line. For a socket, include the signal type: audio, CV, or pulse.
+5. Put other facts in an indented list below the component:
+   - Ranges and specs
+   - The important positions of a knob or a switch, for example "12 o'clock: off"
+   - Normalled connections, for example "Normalled from the sine output of the other oscillator."
+   - Notes about use
+6. Add an indented item only if it gives a new fact. Keep each item to one line if possible.
+7. If two or more components have the same function, list them on one line, for example "`3`, `4` inputs".
+8. If the submodule has two or more identical units, list the components one time. Write "Each <unit> has:". Before that, give the position of each unit, for example "Oscillator One (top)".
+9. Write "input" and "output". Do not use arrows.
+10. If values are missing, list them one time at the end of the section, for example "Missing values: time range, output level."
+11. Use a `###` heading for a component only if a different note must link to it.
+12. Add a tag after the name of these components:
 
 | Component | Tag |
 |---|---|
-| Has no panel label | `(no panel label)`. Give it a name that tells what it is. |
+| Has no panel label | `(no panel label)`. Give it a name that tells what it is. If no component has a label, write that one time at the start of the section. |
 | Is under the panel | `(under the panel)` |
 | Is on the back | `(on the back)` |
-| Is an input with a normalled connection | `(normalled from <source>)` |
 | Has a position that is not confirmed | `(position unconfirmed)` |
-
-### Component descriptions section
-
-1. Give each component one to three sentences.
-2. Tell what the component does, its signal type, and its range.
-   - The signal types are audio, CV, and pulse.
-   - For a knob, tell what it does at the important positions, for example "At 12 o'clock, the feedback is off."
-3. Use the layout that fits the submodule:
-   - A table with the columns "Component", "Function", and "Range or notes". Use a table when each description fits on one line.
-   - A `###` heading for each component. Use headings when a description needs more than one line, or when other notes link to it.
-4. In a `###` heading, write the kind of component after the label, for example "`FM` knob" and "`FM` input". This makes each heading and its anchor unique.
-5. Describe identical components one time, for example "`FM` input (both oscillators)".
 
 ### Additional sections
 
-Use only the sections that apply to the submodule. Use these headings, in this order:
+Use only the sections that apply to the submodule. Do not add a section that has no facts, or that only tells that something does not apply.
+Use these headings, in this order:
 
 | Heading | Contents |
 |---|---|
-| `## Normalled connections` | Internal connections that operate without a patch cable |
-| `## Specs` | Gain, impedance, voltage ranges, and power. Write `[value missing]` for a value that you cannot find. |
+| `## Normalled connections` | Only connections that do not fit one component |
+| `## Specs` | Only specs that do not fit one component |
 | `## Alternate uses` | Other functions, for example the Ring Mod as a VCA |
 | `## Example patches` | Two or three short patches. Link to the full patch note in `Patches/`, if it exists. |
 | `## Calibration` | A short summary and a link to the build and test note of the module |
-| `## Related submodules` | Links to the submodules that you frequently patch with this submodule |
-| `## Background` | The circuit design, the designer, and links to articles |
 
-If a submodule needs a section that is not in the table, put it before `## Background`.
+If a submodule needs a section that is not in the table, put it before `## Sources`.
 
 ### Move content out of a submodule note
 
@@ -132,45 +138,41 @@ Copy this template to start a new submodule note. Remove the parts that do not a
 ```markdown
 # <Name> submodule
 
-Physical module: [<Module>](<module>-module.md)
+Module: [<Module>](<module>-module.md) | [Quick Start](https://www.musicthing.co.uk/Workshop_Quick_Start/#<anchor>)
 
-https://www.musicthing.co.uk/Workshop_Quick_Start/#<anchor>
-
-<One or two sentences: what the submodule does.>
+<Introduction: what the submodule does, then the background.>
 
 ## Contents
 
 - [Components](#components)
-- [Component descriptions](#component-descriptions)
 - [<Additional section>](#<anchor>)
+- [Sources](#sources)
 
 ## Components
 
-Controls:
-- [`<Label>` knob](#<anchor>)
+**Controls**
+- `<Label>` knob: <function>.
+  - <Range, important position, or note>
 
-Inputs:
-- [`<Label>` input](#<anchor>) (normalled from <source>)
+**Inputs**
+- `<Label>` input (<position>): <signal type and function>.
+  - Normalled from <source>.
 
-Outputs:
-- [`<Label>` output](#<anchor>)
+**Outputs**
+- `<Label>` output: <signal type and function>.
 
-Other:
-- [<Name> connector](#<anchor>) (under the panel)
+**Other**
+- <Name> (under the panel): <function>.
 
-## Component descriptions
-
-### `<Label>` knob
-
-<One to three sentences: function, signal type, and range.>
-
-Source: <URL>
+Missing values: <value>, <value>.
 
 ## <Additional section>
 
 <Content>
 
-Source: <URL>
+## Sources
+
+- <URL>
 ```
 
 ## Writing rules (STE)
@@ -183,9 +185,9 @@ Do not change quotes, panel labels, specs, code, URLs, paths, commands, or error
 ## Facts and sources
 
 1. Write facts in your own words. Do not copy long text from a source.
-2. Put the source URLs in a `Source:` or `Sources:` line at the end of the section.
+2. Put the source URLs in a `Source:` or `Sources:` line at the end of the section. In a submodule note, put them in the `## Sources` section.
 3. Write `(unconfirmed)` after a fact or a guess that has no authoritative source.
-4. Write `[value missing]` when a fact is missing. Do not guess.
+4. Write `[value missing]` when a fact is missing. Do not guess. In a submodule note, use the "Missing values:" line of the [Components section](#components-section).
 
 ## Link rules
 

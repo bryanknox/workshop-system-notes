@@ -18,7 +18,7 @@ Prefer these sources, roughly in this order (URLs are in [README.md](README.md))
 
 These are personal notes that may help others. Being helpful, easy to read, and quick to reference come first. So:
 
-- Put source URLs in a `Source:` or `Sources:` line at the end of a section. Don't attribute facts inline (for example, "Music Thing says…").
+- Put source URLs in a `Source:` or `Sources:` line at the end of a section. In submodule notes and the Computer note, use one `## Sources` section at the end instead. Don't attribute facts inline (for example, "Music Thing says…").
 - Mark a fact or guess that has no authoritative source with `(unconfirmed)`. Don't say which sources were checked or what they lack.
 - Don't present guesses about circuit behavior as fact.
 
@@ -42,7 +42,7 @@ The Computer module is a separate, programmable product that has its own ecosyst
 
 ## Writing style
 
-Write notes in Simplified Technical English. The project skill [.claude/skills/technical-english/SKILL.md](.claude/skills/technical-english/SKILL.md) has the rules; run it in rewrite mode on each new or changed note. In short: one meaning per word, no more than 25 words in a description sentence, active voice, present tense, and no filler. Keep URLs, quotes, panel labels, and specs exact. When a fact is missing, write `[value missing]` instead of guessing.
+Write notes in Simplified Technical English. The project skill [.claude/skills/technical-english/SKILL.md](.claude/skills/technical-english/SKILL.md) has the rules; run it in rewrite mode on each new or changed note. In short: one meaning per word, no more than 25 words in a description sentence, active voice, present tense, and no filler. Keep URLs, quotes, panel labels, and specs exact. When a fact is missing, write `[value missing]` instead of guessing. In submodule notes and the Computer note, list missing values once, on the "Missing values:" line of the Components section.
 
 ## Formatting
 
