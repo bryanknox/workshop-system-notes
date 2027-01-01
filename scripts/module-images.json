@@ -133,6 +133,35 @@
       ]
     },
     {
+      "name": "vcf-4-voltages-submodule",
+      "photo": "knobs",
+      "crop": [1283, 634, 1616, 1640],
+      "height": 560,
+      "focus": "4-voltages",
+      "callouts": [
+        {"text": "Outputs", "side": "left", "targets": [[1355, 755, 55], [1355, 933, 55]]},
+        {"text": "Outputs", "side": "right", "targets": [[1483, 755, 55], [1483, 933, 55]]},
+        {"text": "Voltage knob", "side": "left", "targets": [[1424, 1106, 62]]},
+        {"text": "Buttons", "side": "left", "targets": [[1369, 1306, 66], [1369, 1465, 66]]},
+        {"text": "Buttons", "side": "right", "targets": [[1523, 1306, 66], [1523, 1465, 66]]}
+      ]
+    },
+    {
+      "name": "vcf-humpback-filters-submodule",
+      "photo": "knobs",
+      "crop": [1537, 0, 2079, 1640],
+      "height": 800,
+      "focus": "humpback-filters",
+      "callouts": [
+        {"text": "Cutoff knob", "side": "left", "targets": [[1807, 247, 192]]},
+        {"text": "Mode switch", "side": "left", "targets": [[1811, 532, 52]]},
+        {"text": "Lowpass outputs", "side": "right", "targets": [[2008, 757, 55], [2008, 935, 55]]},
+        {"text": "Bandpass/highpass outputs", "side": "right", "targets": [[1875, 935, 55], [1875, 757, 55]], "y": 1050, "line_to": "first"},
+        {"text": "Mode switch", "side": "left", "targets": [[1811, 1156, 52]]},
+        {"text": "Cutoff knob", "side": "left", "targets": [[1807, 1441, 192]]}
+      ]
+    },
+    {
       "name": "mix-slopes-submodule",
       "photo": "knobs",
       "crop": [2002, 0, 2343, 1640],

@@ -30,7 +30,7 @@ Missing values: gain, input impedance.
 
 ## Example patches
 
-- Process external audio: patch an output to the [Ring Mod](vco-ring-mod-submodule.md), a Humpback Filter `IN`, the [Stompbox](vco-stompbox-submodule.md), or a [Mix](mix-mix-submodule.md) input. Quick Start Patch 3 patches an external source into the Ring Mod. Stereo In can supply that source.
+- Process external audio: patch an output to the [Ring Mod](vco-ring-mod-submodule.md), a [Humpback Filter](vcf-humpback-filters-submodule.md) `IN`, the [Stompbox](vco-stompbox-submodule.md), or a [Mix](mix-mix-submodule.md) input. Quick Start Patch 3 patches an external source into the Ring Mod. Stereo In can supply that source.
 - Stereo filter (unconfirmed): patch one output to each Humpback Filter `IN`. Patch the two filter outputs to Mix channels 1 and 2. Pan one channel left and the other channel right.
 
 ## Sources

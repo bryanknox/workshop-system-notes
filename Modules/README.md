@@ -15,8 +15,8 @@ From left to right:
    4. [Stompbox](vco-stompbox-submodule.md)
 3. [VCF](vcf-module.md)
    1. [Amplifier](vcf-amplifier-submodule.md)
-   2. 4 Voltages
-   3. Humpback Filters
+   2. [4 Voltages](vcf-4-voltages-submodule.md)
+   3. [Humpback Filters](vcf-humpback-filters-submodule.md)
 4. [Mix](mix-module.md)
    1. [Slopes](mix-slopes-submodule.md)
    2. [Mix](mix-mix-submodule.md)

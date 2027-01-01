@@ -61,7 +61,7 @@ Missing values: time range, `CV` input range, output level.
 
 - Envelope: patch a pulse output of the [Computer](computer-module.md) to the input. Set the Shape switch to Falling (down). Use the Time knob to set the decay time.
 - LFO: set the `Loop` / `Blip` switch to `Loop`. Use the Shape switch to set the shape of the LFO.
-- Modulate the time: patch a voltage from 4 Voltages (VCF module) to the `CV` input (unconfirmed).
+- Modulate the time: patch a voltage from [4 Voltages](vcf-4-voltages-submodule.md) to the `CV` input (unconfirmed).
 
 ## Troubleshooting
 

@@ -44,7 +44,7 @@ Missing values: knob range, input level, `L` and `R` output level, headphone out
 ## Example patches
 
 - First sound: patch the top sine output of the [SineSquare Oscillators](vco-sine-square-submodule.md) to the `1` input. Set the `1` knob and the `Pan 1` knob to 12 o'clock. Slowly turn up the volume knob.
-- Dual filter: patch the bottom output of the Humpback Filters (VCF module) to a Mix input. This gives the MS20 dual filter setup.
+- Dual filter: set the top switch of the [Humpback Filters](vcf-humpback-filters-submodule.md) to highpass. Patch the bottom lowpass output to a Mix input. This gives the MS20 dual filter setup.
 - Stereo filter (unconfirmed): patch each [Stereo In](vco-stereo-in-submodule.md) output to a Humpback Filter `IN`. Patch the filter outputs to the `1` and `2` inputs. Turn `Pan 1` left and `Pan 2` right.
 
 ## Sources
